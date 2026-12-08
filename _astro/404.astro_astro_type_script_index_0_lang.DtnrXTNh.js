@@ -1,0 +1,1 @@
+import{c as e,m as t}from"./motor.Dx3zG18P.js";t.set(`[data-entra]`,{autoAlpha:1});var n=document.querySelector(`[data-ruido]`),r=n?.getContext(`2d`);if(n&&r){n.width=240,n.height=135;let i=r.createImageData(240,135),a=()=>{for(let e=0;e<i.data.length;e+=4){let t=Math.random()*255;i.data[e]=i.data[e+1]=i.data[e+2]=t,i.data[e+3]=255}r.putImageData(i,0,0)};a(),e||t.ticker.add(a)}
